@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local data and databases
+data/processed/*
+!data/processed/.gitkeep
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Environment secrets
+.env
