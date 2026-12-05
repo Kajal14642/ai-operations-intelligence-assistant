@@ -3,7 +3,7 @@
 A beginner-friendly, local-first project for analysing fictional business operations data.
 
 ## Version 1 goal
-Upload or load employee-month operational data, validate it, calculate basic KPIs, and produce clear reports.
+Load employee-month operational data from a predefined CSV file, validate it, calculate basic KPIs, and produce clear reports.
 
 ## Project structure
 - `data/raw/` — original input files (keep unchanged)
