@@ -51,7 +51,7 @@ This starter project uses synthetic sample data only. Do not place employer, cus
 
 ```bash
 pip install -r requirements.txt
-
+```
 ## Running the Application
 
 ### 1. Process the sample data
