@@ -1,0 +1,11 @@
+employee_id,employee_name,region,month,revenue_lakh,target_lakh,onboarding_count
+E101,Aarav Sharma,North,2026-04,15.0,18.0,12
+E102,Meera Iyer,South,2026-04,20.0,19.0,16
+E103,Kabir Singh,West,2026-04,12.0,15.0,9
+E101,Aarav Sharma,North,2026-05,17.5,18.0,14
+E102,Meera Iyer,South,2026-05,18.0,19.0,13
+E103,Kabir Singh,West,2026-05,16.0,15.0,11
+E101,Aarav Sharma,North,2026-04,15.0,18.0,12
+E104,,East,2026-04,-5.0,10.0,8
+
+
